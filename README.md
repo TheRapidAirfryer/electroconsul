@@ -21,5 +21,12 @@ npx serve .
 
 ## Estructura
 
-- `index.html`: toda la página.
-- `img/`: logo, favicon y fotos de proyectos (optimizadas).
+- `index.html`: inicio
+- `nosotros.html`: historia, misión, visión y valores
+- `servicios.html`: servicios por categoría y proceso de trabajo
+- `proyectos.html`: galería de proyectos y clientes
+- `equipos.html`: renta de grúa y venta de materiales
+- `contacto.html`: datos de contacto y formulario (envía por WhatsApp)
+- `404.html`: página de error
+- `css/styles.css` y `js/main.js`: estilos y scripts compartidos
+- `img/`: logo, favicon y fotos (optimizadas)
