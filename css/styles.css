@@ -255,3 +255,10 @@ footer .logo{margin-bottom:14px}
 .more:hover svg{transform:translateX(3px)}
 .btn svg{transition:transform .2s}.btn:hover svg:last-child{transform:translateX(3px)}
 @media(max-width:560px){.split .btn,.band .btn{width:100%}}
+
+/* enlaces "ver todos" en los encabezados de sección: botón con borde */
+.head .more{border:2px solid var(--k);border-radius:999px;padding:0 20px;min-height:46px;background:transparent;transition:background .2s,color .2s}
+.head .more:hover{background:var(--k);color:#fff}
+.dark .head .more{border-color:#fff;color:#fff}
+.dark .head .more:hover{background:#fff;color:var(--k)}
+@media(max-width:560px){.head{flex-direction:column;align-items:flex-start}.head .more{width:100%;justify-content:center}}
