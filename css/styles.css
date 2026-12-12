@@ -268,3 +268,10 @@ footer .logo{margin-bottom:14px}
 .legal h2{font-size:clamp(24px,3vw,30px);margin-top:1.6em}
 .legal ul{padding-left:22px;margin:0 0 1em}.legal li{margin-bottom:6px}
 .legal a{color:#8a6f00;font-weight:600}
+
+/* tarjetas de clientes: rejilla sin huecos */
+.clients{grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;background:none;border:0;border-radius:0;overflow:visible}
+.clients div{border:1px solid #2c2c2c;border-radius:14px;background:var(--k2)}
+.clients div:first-child{grid-row:span 2;border-color:var(--y)}
+@media(max-width:980px){.clients{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.clients{grid-template-columns:1fr}.clients div:first-child{grid-row:auto}}
