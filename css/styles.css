@@ -249,3 +249,9 @@ footer .logo{margin-bottom:14px}
 .marq li:hover img{filter:none;opacity:1}
 @keyframes marq{to{transform:translateX(-100%)}}
 @media(prefers-reduced-motion:reduce){.marq{flex-wrap:wrap;-webkit-mask-image:none;mask-image:none}.marq ul{animation:none;flex-wrap:wrap;flex:1 1 auto;justify-content:center;padding:0 16px}.marq ul[aria-hidden]{display:none}}
+
+/* enlaces con flecha */
+.more svg{width:18px;height:18px;flex:none;transition:transform .2s}
+.more:hover svg{transform:translateX(3px)}
+.btn svg{transition:transform .2s}.btn:hover svg:last-child{transform:translateX(3px)}
+@media(max-width:560px){.split .btn,.band .btn{width:100%}}
