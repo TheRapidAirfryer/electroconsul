@@ -235,3 +235,17 @@ footer .logo{margin-bottom:14px}
 
 .wa{position:fixed;right:18px;bottom:18px;z-index:40;width:60px;height:60px;border-radius:50%;background:#25d366;color:#fff;display:grid;place-items:center;box-shadow:0 8px 24px rgba(0,0,0,.3)}
 .wa svg{width:32px;height:32px}
+
+/* cinta de clientes */
+.marq{display:flex;overflow:hidden;gap:0;-webkit-mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
+.marq ul{display:flex;flex:none;gap:18px;list-style:none;margin:0;padding:0 9px;animation:marq 40s linear infinite}
+.marq:hover ul{animation-play-state:paused}
+.marq li{flex:none;display:grid;place-items:center;height:96px;min-width:210px;padding:0 28px;border-radius:14px;background:#fff;border:1px solid var(--line)}
+.marq.on-dark li{background:#1b1b1b;border-color:#2c2c2c}
+.marq li span{font:700 22px/1.1 "Barlow Condensed",sans-serif;text-transform:uppercase;letter-spacing:.03em;color:var(--g);text-align:center;white-space:nowrap;transition:color .2s}
+.marq li:hover span{color:var(--y)}
+.marq li img{max-height:56px;max-width:170px;width:auto;filter:grayscale(1);opacity:.75;transition:filter .2s,opacity .2s}
+.marq.on-dark li img{filter:grayscale(1) brightness(1.6)}
+.marq li:hover img{filter:none;opacity:1}
+@keyframes marq{to{transform:translateX(-100%)}}
+@media(prefers-reduced-motion:reduce){.marq{flex-wrap:wrap;-webkit-mask-image:none;mask-image:none}.marq ul{animation:none;flex-wrap:wrap;flex:1 1 auto;justify-content:center;padding:0 16px}.marq ul[aria-hidden]{display:none}}

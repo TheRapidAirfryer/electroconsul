@@ -1,0 +1,4 @@
+Ponga aquí los logos de los clientes (SVG o PNG con fondo transparente) con estos nombres y vuelva a generar el sitio:
+william-molina, hospital-del-caribe, las-palmas-roatan, indura, municipalidad-de-roatan, hospital-del-valle, medimall, panzela, corinsa, duracreto, black-iguana-golf-club, mohnsa, hotel-la-cordillera
+Ejemplo: img/clientes/medimall.png
+Si un logo no existe, la cinta muestra el nombre del cliente.
