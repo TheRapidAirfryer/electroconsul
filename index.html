@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Electroconsul</title>
+<meta name="claude:search" content="Sitio web corporativo de Electroconsul, empresa hondureña de electromecánica y consultoría eléctrica. Presenta servicios de alta y media tensión, transformadores, plantas generadoras, automatización, renta de grúa y venta de materiales, una galería de proyectos con fotos reales, clientes, misión y visión, y un formulario que envía la cotización por WhatsApp. Estilo industrial en negro, amarillo y gris con fotos de obra.">
+<meta name="description" content="Electroconsul, Electromecánica y Consultorías. Servicios eléctricos industriales y comerciales, alta y media tensión, transformadores, plantas generadoras, automatización y renta de grúa en Honduras.">
+<link rel="icon" href="img/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#121212);--ink:light-dark(#141414,#f2f2f2);--mute:light-dark(#555,#b4b4b4);
+--zone:light-dark(#f3f3f1,#1b1b1b);--line:light-dark(#e2e2de,#2c2c2c);--card:light-dark(#fff,#1a1a1a);
+--y:#ffce02;--g:#8b8b8a;--k:#111}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Barlow,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Barlow Condensed",Barlow,sans-serif;line-height:1.05;margin:0 0 .45em;font-weight:700}
+h1{font-size:clamp(40px,6vw,68px);text-transform:uppercase}
+h2{font-size:clamp(32px,4vw,48px);text-transform:uppercase}
+h3{font-size:22px}
+p{margin:0 0 1em;max-width:66ch}
+a{color:inherit}
+img{display:block;max-width:100%}
+.wrap{max-width:1240px;margin:0 auto;padding:0 clamp(16px,4vw,32px)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:50px;padding:0 24px;border-radius:999px;font:700 17px Barlow,sans-serif;text-decoration:none;border:2px solid transparent;cursor:pointer}
+.btn svg{width:20px;height:20px}
+.btn.y{background:var(--y);color:var(--k)}.btn.y:hover{background:#ffe04d}
+.btn.o{border-color:#fff;color:#fff}.btn.o:hover{background:rgba(255,255,255,.1)}
+.btn.k{background:var(--k);color:#fff}
+:focus-visible{outline:3px solid var(--y);outline-offset:3px}
+
+/* header */
+header{position:sticky;top:0;z-index:30;background:var(--k);color:#fff;border-bottom:3px solid var(--y)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;min-height:68px;gap:16px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none}
+.logo img{width:34px;height:auto}
+.logo b{font:800 26px/1 "Barlow Condensed",sans-serif;letter-spacing:.02em}
+.logo small{display:block;font:500 12px/1.2 Barlow,sans-serif;color:#bbb}
+nav ul{display:flex;gap:2px;list-style:none;margin:0;padding:0;align-items:center}
+nav a{display:block;padding:10px 12px;text-decoration:none;font-weight:600;border-radius:6px}
+nav a:hover{color:var(--y)}
+nav .btn{min-height:44px;margin-left:8px;padding:0 18px}
+nav .btn:hover{color:var(--k)}
+#menu{display:none;background:none;border:2px solid #444;color:#fff;width:46px;height:46px;border-radius:8px;cursor:pointer}
+#menu svg{width:22px;height:22px}
+@media(max-width:940px){#menu{display:grid;place-items:center}nav ul{display:none;position:absolute;left:0;right:0;top:71px;flex-direction:column;align-items:stretch;background:var(--k);padding:8px 16px 20px;border-bottom:3px solid var(--y)}nav.open ul{display:flex}nav .btn{margin:8px 0 0}}
+
+/* hero */
+.hero{position:relative;color:#fff;background:var(--k);min-height:min(88vh,760px);display:flex;align-items:flex-end;overflow:hidden}
+.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:60% 40%}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(10,10,10,.92) 0%,rgba(10,10,10,.7) 45%,rgba(10,10,10,.15) 100%),linear-gradient(0deg,rgba(10,10,10,.85),transparent 45%)}
+.hero .wrap{position:relative;z-index:1;width:100%;padding-top:72px;padding-bottom:40px}
+.kick{display:inline-flex;align-items:center;gap:8px;font-weight:600;color:var(--y);margin-bottom:14px}
+.kick::before{content:"";width:28px;height:3px;background:var(--y)}
+.hero h1{max-width:13ch}
+.hero h1 span{color:var(--y)}
+.hero p{font-size:19px;color:#ddd;max-width:52ch}
+.acts{display:flex;flex-wrap:wrap;gap:12px;margin:26px 0 44px}
+.facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid rgba(255,255,255,.2)}
+.facts div{padding:18px 16px 0 0}
+.facts b{display:block;font:700 34px/1.1 "Barlow Condensed",sans-serif;color:var(--y)}
+.facts span{font-size:15px;color:#ccc}
+@media(max-width:720px){.facts{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+section{padding:clamp(60px,8vw,104px) 0}
+.zone{background:var(--zone)}
+.dark{background:var(--k);color:#fff}
+.head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:12px 32px;margin-bottom:40px}
+.head p{color:var(--mute);margin:0;max-width:52ch}
+.dark .head p{color:#bbb}
+
+/* services */
+.svcs{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:18px}
+.svc{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:26px;transition:transform .2s,border-color .2s}
+.svc:hover{transform:translateY(-3px);border-color:var(--y)}
+.svc i{display:grid;place-items:center;width:52px;height:52px;border-radius:12px;background:var(--y);color:var(--k);margin-bottom:16px}
+.svc i svg{width:28px;height:28px}
+.svc p{color:var(--mute);font-size:16px;margin:0}
+
+/* grua */
+.split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,64px);align-items:center}
+.split img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:16px}
+.ticks{list-style:none;padding:0;margin:20px 0 28px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.ticks li{display:flex;gap:10px;align-items:flex-start;font-weight:600}
+.ticks li::before{content:"";flex:none;width:22px;height:22px;margin-top:2px;border-radius:50%;background:var(--y) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='m6 12 4 4 8-8' fill='none' stroke='%23111' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/16px no-repeat}
+.pill{display:inline-block;background:var(--y);color:var(--k);font-weight:700;padding:4px 14px;border-radius:999px;font-size:15px;margin-bottom:14px}
+@media(max-width:820px){.split{grid-template-columns:1fr}.split img{aspect-ratio:4/3}}
+@media(max-width:480px){.ticks{grid-template-columns:1fr}}
+
+/* projects */
+.filters{display:flex;flex-wrap:wrap;gap:8px}
+.filters button{min-height:44px;padding:0 18px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:600 16px Barlow,sans-serif;cursor:pointer}
+.filters button[aria-pressed=true]{background:var(--k);color:#fff;border-color:var(--k)}
+:root[data-theme=dark] .filters button[aria-pressed=true]{background:var(--y);color:var(--k)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .filters button[aria-pressed=true]{background:var(--y);color:var(--k);border-color:var(--y)}}
+.gal{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.gal figure{margin:0;position:relative;border-radius:14px;overflow:hidden;background:var(--k);cursor:zoom-in}
+.gal figure[hidden]{display:none}
+.gal img{width:100%;aspect-ratio:4/3;object-fit:cover;transition:transform .4s}
+.gal figure:hover img{transform:scale(1.04)}
+.gal figcaption{position:absolute;left:0;right:0;bottom:0;padding:40px 18px 16px;color:#fff;background:linear-gradient(0deg,rgba(0,0,0,.85),transparent)}
+.gal figcaption b{display:block;font:700 22px/1.1 "Barlow Condensed",sans-serif}
+.gal figcaption span{font-size:14px;color:var(--y);font-weight:600}
+@media(max-width:900px){.gal{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.gal{grid-template-columns:1fr}}
+dialog{border:0;padding:0;background:transparent;max-width:min(96vw,1100px)}
+dialog::backdrop{background:rgba(0,0,0,.88)}
+dialog img{max-height:82vh;width:auto;margin:0 auto;border-radius:10px}
+dialog p{color:#fff;text-align:center;margin:12px auto 0;font-weight:600}
+dialog button{position:fixed;top:14px;right:14px;width:48px;height:48px;border-radius:50%;border:0;background:var(--y);color:var(--k);font-size:26px;cursor:pointer}
+
+/* clients */
+.clients{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:1px;background:#2a2a2a;border:1px solid #2a2a2a;border-radius:14px;overflow:hidden}
+.clients div{background:var(--k);padding:22px}
+.clients b{display:block;font:700 21px/1.15 "Barlow Condensed",sans-serif;color:#fff;margin-bottom:6px}
+.clients span{font-size:15px;color:#aaa}
+.others{margin-top:28px;display:flex;flex-wrap:wrap;gap:10px}
+.others span{border:1px solid #3a3a3a;border-radius:999px;padding:8px 16px;font-weight:600;color:#ddd}
+
+/* about */
+.about{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(28px,5vw,64px)}
+.mv{display:grid;gap:16px}
+.mv div{background:var(--card);border:1px solid var(--line);border-left:6px solid var(--y);border-radius:12px;padding:22px}
+.mv h3{margin-bottom:6px}.mv p{margin:0;color:var(--mute)}
+.vals{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0 26px}
+.vals span{background:var(--k);color:var(--y);font-weight:700;padding:8px 18px;border-radius:999px}
+:root[data-theme=dark] .vals span{background:var(--y);color:var(--k)}
+.timeline{display:grid;grid-template-columns:auto minmax(0,1fr);gap:6px 18px;margin-top:8px}
+.timeline b{font:700 26px/1.2 "Barlow Condensed",sans-serif;color:var(--g)}
+.timeline p{margin:0 0 10px}
+.rep{margin-top:22px;padding-top:18px;border-top:1px solid var(--line);font-size:16px;color:var(--mute)}
+@media(max-width:860px){.about{grid-template-columns:1fr}}
+
+/* materials band */
+.band{background:var(--y);color:var(--k);padding:clamp(40px,6vw,64px) 0}
+.band .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:20px}
+.band h2{margin:0}.band p{margin:6px 0 0;font-weight:500}
+
+/* contact */
+.contact .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(28px,5vw,64px)}
+.info{list-style:none;padding:0;margin:24px 0 0;display:grid;gap:4px}
+.info li{display:flex;gap:14px;align-items:flex-start;padding:14px 0;border-bottom:1px solid #2c2c2c}
+.info i{flex:none;display:grid;place-items:center;width:44px;height:44px;border-radius:50%;background:var(--y);color:var(--k)}
+.info i svg{width:22px;height:22px}
+.info small{display:block;color:#999;font-size:14px}
+.info a,.info strong{font-weight:600;text-decoration:none;color:#fff;font-size:18px}
+.info a:hover{color:var(--y)}
+form{background:var(--card);color:var(--ink);padding:clamp(22px,3vw,34px);border-radius:16px;display:grid;gap:14px;align-self:start}
+form h3{font-size:28px;margin:0}
+label{font-size:15px;font-weight:600;display:grid;gap:6px}
+input,textarea,select{font:16px Barlow,sans-serif;padding:12px 14px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink);min-height:50px;width:100%}
+textarea{min-height:120px;resize:vertical}
+.row2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+#ok{display:none;padding:12px 14px;border-radius:10px;background:var(--zone);font-size:15px}
+.fine{font-size:14px;color:var(--mute);margin:0}
+@media(max-width:860px){.contact .wrap{grid-template-columns:1fr}}
+@media(max-width:520px){.row2{grid-template-columns:1fr}}
+
+footer{background:#0a0a0a;color:#999;padding:40px 0;font-size:15px}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:18px}
+footer .logo b{color:#fff}
+footer a{text-decoration:none}footer a:hover{color:var(--y)}
+
+.wa{position:fixed;right:18px;bottom:18px;z-index:40;width:60px;height:60px;border-radius:50%;background:#25d366;color:#fff;display:grid;place-items:center;box-shadow:0 8px 24px rgba(0,0,0,.3)}
+.wa svg{width:32px;height:32px}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <a class="logo" href="#inicio" aria-label="Electroconsul, inicio">
+      <img src="img/logo-mark.png" alt="" width="34" height="44">
+      <span><b>ELECTROCONSUL</b><small>Electromecánica y Consultorías</small></span>
+    </a>
+    <nav id="nav" aria-label="Principal">
+      <button id="menu" aria-expanded="false" aria-controls="links" aria-label="Abrir menú"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+      <ul id="links">
+        <li><a href="#servicios">Servicios</a></li>
+        <li><a href="#grua">Renta de grúa</a></li>
+        <li><a href="#proyectos">Proyectos</a></li>
+        <li><a href="#clientes">Clientes</a></li>
+        <li><a href="#nosotros">Nosotros</a></li>
+        <li><a class="btn y" href="#contacto">Cotizar</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+<section class="hero" id="inicio">
+  <img src="img/hero.jpg" alt="Grúa de Electroconsul instalando postes en el proyecto residencial Santa Elena">
+  <div class="wrap">
+    <div class="kick">Innovando en la ingeniería</div>
+    <h1>Soluciones eléctricas <span>de alta calidad</span> para industria y comercio</h1>
+    <p>Diseñamos, construimos y damos mantenimiento a sistemas eléctricos de alta, media y baja tensión en todo Honduras, con los mejores materiales y estándares de construcción.</p>
+    <div class="acts">
+      <a class="btn y" href="#contacto">Solicitar cotización</a>
+      <a class="btn o" href="https://wa.me/50496096219" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.8s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .5l-.3.5-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l2 .9c.3.2.5.2.5.4.1.1.1.7-.1 1.3Z"/></svg>Escríbanos por WhatsApp</a>
+    </div>
+    <div class="facts">
+      <div><b>Desde 1994</b><span>trayectoria en electromecánica</span></div>
+      <div><b>2015</b><span>fundación de Electroconsul</span></div>
+      <div><b>CIMEQH 0243</b><span>ingeniero colegiado</span></div>
+      <div><b>San Pedro Sula</b><span>proyectos en todo el país</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="servicios">
+  <div class="wrap">
+    <div class="head">
+      <div><div class="kick">Lo que hacemos</div><h2>Nuestros servicios</h2></div>
+      <p>Desde el estudio y el diseño hasta la instalación, el mantenimiento y la atención de emergencias.</p>
+    </div>
+    <div class="svcs" id="svcs"></div>
+  </div>
+</section>
+
+<section class="zone" id="grua">
+  <div class="wrap split">
+    <img src="img/grua.jpg" alt="Grúa Elliott H50 de Electroconsul con canasta elevada junto a un poste" loading="lazy">
+    <div>
+      <span class="pill">Grúa Elliott H50</span>
+      <h2>Renta de grúa con operador</h2>
+      <p>Alcance y precisión para cada proyecto. Ponemos a su disposición nuestra grúa Elliott H50 con operadores expertos, equipo en excelentes condiciones y el respaldo técnico de Electroconsul.</p>
+      <ul class="ticks">
+        <li>Instalación de postes</li>
+        <li>Apertura de agujeros</li>
+        <li>Cortes de ramas</li>
+        <li>Instalación de transformadores</li>
+      </ul>
+      <a class="btn k" href="#contacto" data-svc="Renta de grúa Elliott H50">Cotizar la grúa</a>
+    </div>
+  </div>
+</section>
+
+<section id="proyectos">
+  <div class="wrap">
+    <div class="head">
+      <div><div class="kick">Trabajo comprobado</div><h2>Proyectos</h2></div>
+      <div class="filters" id="filters" role="group" aria-label="Filtrar proyectos"></div>
+    </div>
+    <div class="gal" id="gal"></div>
+  </div>
+</section>
+
+<section class="dark" id="clientes">
+  <div class="wrap">
+    <div class="head">
+      <div><div class="kick">Confianza</div><h2>Clientes y obras destacadas</h2></div>
+      <p>Empresas, desarrollos e instituciones que han confiado en nuestro trabajo.</p>
+    </div>
+    <div class="clients" id="clients"></div>
+    <div class="others" id="others"></div>
+  </div>
+</section>
+
+<section id="nosotros">
+  <div class="wrap about">
+    <div>
+      <div class="kick">Quiénes somos</div>
+      <h2>Más de tres décadas de electromecánica</h2>
+      <p>Electromecánica y Consultorías, Electroconsul, es una empresa del sector industrial y comercial con sede en San Pedro Sula, Cortés. Nos enfocamos en la construcción electromecánica y hemos ampliado nuestro alcance a nuevos campos de la ingeniería para responder a lo que el mercado necesita.</p>
+      <div class="timeline">
+        <b>1994</b><p>Inicia operaciones Ingeniería Electromecánica Ortiz.</p>
+        <b>2015</b><p>El 25 de junio nace Electromecánica y Consultorías, que continúa el trabajo con nueva razón social y cumpliendo todos los requisitos legales.</p>
+        <b>Hoy</b><p>Atendemos proyectos de energía, iluminación, automatización y mantenimiento en todo el país.</p>
+      </div>
+      <div class="vals"><span>Integridad</span><span>Calidad</span><span>Puntualidad</span><span>Competitividad</span></div>
+      <p class="rep"><strong>Representante legal:</strong> Ing. Misael Ortiz Alvarado, ingeniero mecánico especializado en ingeniería electromecánica y eléctrica, colegiado CIMEQH n.º 0243.</p>
+    </div>
+    <div class="mv">
+      <div><h3>Misión</h3><p>Revolucionar y brindar un servicio de ingeniería de alta calidad con profesionalismo, utilizando los productos de mejor calidad del mercado y manteniendo los estándares de construcción en ingeniería.</p></div>
+      <div><h3>Visión</h3><p>Ser una empresa influyente a nivel nacional e internacional, trabajando con los más altos estándares de construcción en los campos de la ingeniería.</p></div>
+      <div><h3>Objetivos</h3><p>Asegurar la calidad en cada proyecto, promover el profesionalismo, ampliar nuestra presencia en el mercado y entregar cada obra a tiempo.</p></div>
+    </div>
+  </div>
+</section>
+
+<div class="band">
+  <div class="wrap">
+    <div>
+      <h2>Venta de materiales</h2>
+      <p>Materiales para electricidad, automatización, construcción, herramientas y maquinaria.</p>
+    </div>
+    <a class="btn k" href="#contacto" data-svc="Venta de materiales">Consultar disponibilidad</a>
+  </div>
+</div>
+
+<section class="dark contact" id="contacto">
+  <div class="wrap">
+    <div>
+      <div class="kick">Contacto</div>
+      <h2>Cotice su proyecto con nosotros</h2>
+      <p style="color:#bbb">Cuéntenos qué necesita y le responderemos con una propuesta. Para emergencias eléctricas, llámenos directamente.</p>
+      <ul class="info">
+        <li><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2Z"/></svg></i><span><small>Teléfonos</small><a href="tel:+50496096219">+504 9609-6219</a><br><a href="tel:+50496744553">+504 9674-4553</a></span></li>
+        <li><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg></i><span><small>Correo</small><a href="mailto:elecon.hn@gmail.com">elecon.hn@gmail.com</a></span></li>
+        <li><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5h0"/></svg></i><span><small>Instagram</small><a href="https://www.instagram.com/electroconsulhn/" target="_blank" rel="noopener">@electroconsulhn</a></span></li>
+        <li><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg></i><span><small>Dirección</small><strong>Barrio Villa Florencia, 6.ª y 7.ª avenida, 20 calle, bloque B, San Pedro Sula, Cortés</strong></span></li>
+      </ul>
+    </div>
+    <form id="form" novalidate>
+      <h3>Solicitar cotización</h3>
+      <div class="row2">
+        <label>Nombre<input id="f-name" required autocomplete="name"></label>
+        <label>Teléfono<input id="f-tel" type="tel" autocomplete="tel"></label>
+      </div>
+      <label>Empresa o proyecto<input id="f-co" autocomplete="organization"></label>
+      <label>Servicio<select id="f-svc"></select></label>
+      <label>¿Qué necesita?<textarea id="f-msg" required></textarea></label>
+      <button class="btn y" type="submit"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Z"/></svg>Enviar por WhatsApp</button>
+      <p class="fine">Su solicitud se abrirá en WhatsApp lista para enviar a nuestro equipo.</p>
+      <div id="ok" role="status"></div>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <a class="logo" href="#inicio"><img src="img/logo-mark.png" alt="" width="28" height="36"><b>ELECTROCONSUL</b></a>
+    <span>© <span id="yr"></span> Electromecánica y Consultorías. San Pedro Sula, Honduras.</span>
+    <span><a href="#servicios">Servicios</a> · <a href="#proyectos">Proyectos</a> · <a href="#contacto">Contacto</a></span>
+  </div>
+</footer>
+
+<a class="wa" href="https://wa.me/50496096219" target="_blank" rel="noopener" aria-label="Escribir por WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.8s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .5l-.3.5-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l2 .9c.3.2.5.2.5.4.1.1.1.7-.1 1.3Z"/></svg></a>
+
+<dialog id="lb"><button id="lbx" aria-label="Cerrar">×</button><img id="lbi" alt=""><p id="lbc"></p></dialog>
+
+<script>
+{
+const P = d => `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${d}</svg>`;
+const ic = {
+  bolt:'<path d="M13 2 4 14h7l-1 8 9-12h-7z"/>',
+  tower:'<path d="M8 22 12 2l4 20M6 7h12M7 12h10M9 17h6M9.5 12 14 17M14.5 12 10 17"/>',
+  trafo:'<rect x="4" y="7" width="16" height="13" rx="2"/><path d="M8 7V4M16 7V4M8 12h8M8 16h8"/>',
+  gen:'<rect x="2" y="7" width="20" height="12" rx="2"/><path d="M6 19v2M18 19v2M12 10l-2 3h4l-2 3"/>',
+  cpu:'<rect x="5" y="5" width="14" height="14" rx="2"/><rect x="9" y="9" width="6" height="6"/><path d="M9 2v3M15 2v3M9 19v3M15 19v3M2 9h3M2 15h3M19 9h3M19 15h3"/>',
+  earth:'<path d="M12 2v10M5 12h14M7 16h10M9.5 20h5"/>',
+  gauge:'<path d="M4 18a8 8 0 1 1 16 0"/><path d="m12 18 4-6"/>',
+  bulb:'<path d="M9 18h6M10 22h4M12 2a7 7 0 0 0-4 12.7V16h8v-1.3A7 7 0 0 0 12 2Z"/>',
+  wrench:'<path d="M14.7 6.3a4 4 0 0 0 5 5L22 14l-8 8-2.3-2.3a4 4 0 0 0-5-5L2 10l8-8z"/>',
+  med:'<path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6z"/><path d="M12 9v6M9 12h6"/>',
+  chip:'<path d="M3 7h18v10H3z"/><path d="M7 11h2v2H7zM12 11h5"/>',
+  weld:'<path d="m14 4 6 6M4 20l9-9M17 7l-4 4M5 13l-2 2M9 3 7 5"/>'
+};
+const svcs = [
+  ['bolt','Servicios eléctricos industriales y comerciales','Instalaciones eléctricas completas para naves, oficinas, comercios y residenciales.'],
+  ['tower','Alta y media tensión','Diseño y construcción de circuitos primarios, líneas y redes de distribución.'],
+  ['trafo','Transformadores','Instalación y mantenimiento de transformadores y sistemas secundarios aéreos o subterráneos.'],
+  ['gen','Plantas generadoras','Venta, instalación y mantenimiento de plantas eléctricas para hogar, trabajo o negocio.'],
+  ['cpu','Automatización y control','Programación de sistemas automatizados, tableros de control y arrancadores.'],
+  ['earth','Sistemas de tierra','Estudios, diseño e instalación de sistemas de puesta a tierra.'],
+  ['gauge','Estudios de consumo eléctrico','Medición y análisis para conocer y optimizar su consumo de energía.'],
+  ['bulb','Iluminación','Estudio e instalación de iluminación vial, de puentes, accesos y áreas comerciales.'],
+  ['wrench','Mantenimiento y emergencias','Mantenimiento preventivo y correctivo, limpieza eléctrica y atención a fallas.'],
+  ['med','Protección de equipo médico','Instalaciones y protecciones eléctricas para equipos de rayos X y uso hospitalario.'],
+  ['chip','Reparación electrónica','Arreglo de placas electrónicas, supresores de picos y protectores de voltaje.'],
+  ['weld','Soldadura y estructuras','Reparación de soldaduras metálicas y fabricación de estructuras.']
+];
+document.getElementById('svcs').innerHTML = svcs.map(([k,t,d]) => `<div class="svc"><i>${P(ic[k])}</i><h3>${t}</h3><p>${d}</p></div>`).join('');
+document.getElementById('f-svc').innerHTML = ['Seleccione un servicio',...svcs.map(s=>s[1]),'Renta de grúa Elliott H50','Venta de materiales','Otro'].map(s=>`<option>${s}</option>`).join('');
+
+const proj = [
+  ['puente-alvarado','Puente Laguna de Alvarado','Iluminación'],
+  ['planta-hdv','Planta generadora, Hospital del Valle','Energía'],
+  ['transformador-buenos-aires','Instalación de transformador, Buenos Aires','Energía'],
+  ['rayos-x-medimall','Instalación de rayos X, Medimall','Hospitalario'],
+  ['puente-jucutuma','Puente Jucutuma','Iluminación'],
+  ['automatizacion','Tablero de automatización','Automatización'],
+  ['black-iguana','West Bay Golf Club Black Iguana, Roatán','Automatización'],
+  ['mantenimiento','Mantenimiento de planta generadora','Mantenimiento'],
+  ['iglesia-roatan','Iglesia en Roatán','Mantenimiento'],
+  ['bosques-alejandria','Bosques de Alejandría','Energía'],
+  ['despeje-fesitranh','Despeje Fesitranh','Energía'],
+  ['puentes-carmenes','Puentes Los Cármenes','Iluminación'],
+  ['giros-tara','Solución Giros Tara','Iluminación'],
+  ['las-brisas','Las Brisas, aislamiento','Energía']
+];
+const cats = ['Todos',...new Set(proj.map(p=>p[2]))];
+const fl = document.getElementById('filters'), gal = document.getElementById('gal');
+fl.innerHTML = cats.map((c,i)=>`<button type="button" aria-pressed="${i===0}" data-c="${c}">${c}</button>`).join('');
+gal.innerHTML = proj.map(([f,t,c])=>`<figure data-c="${c}" tabindex="0"><img src="img/${f}.jpg" alt="${t}" loading="lazy"><figcaption><span>${c}</span><b>${t}</b></figcaption></figure>`).join('');
+fl.addEventListener('click', e => {
+  const b = e.target.closest('button'); if (!b) return;
+  fl.querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', x === b));
+  gal.querySelectorAll('figure').forEach(f => f.hidden = !(b.dataset.c === 'Todos' || f.dataset.c === b.dataset.c));
+});
+const lb = document.getElementById('lb'), lbi = document.getElementById('lbi'), lbc = document.getElementById('lbc');
+const open = f => { const im = f.querySelector('img'); lbi.src = im.src; lbi.alt = im.alt; lbc.textContent = im.alt; if (lb.showModal) lb.showModal(); };
+gal.addEventListener('click', e => { const f = e.target.closest('figure'); if (f) open(f); });
+gal.addEventListener('keydown', e => { const f = e.target.closest('figure'); if (f && (e.key === 'Enter' || e.key === ' ')) { e.preventDefault(); open(f); } });
+document.getElementById('lbx').addEventListener('click', () => lb.close());
+lb.addEventListener('click', e => { if (e.target === lb) lb.close(); });
+
+const clients = [
+  ['William & Molina Constructora','Circuitos primarios y transformadores para el intercambio Río de Piedras y los residenciales Casa Maya 1 y 2, Santa Isabel y Santa Elena.'],
+  ['Hospital del Caribe, Puerto Cortés','Diseño y construcción del sistema primario, transformador y sistemas eléctricos internos del hospital.'],
+  ['Complejo Las Palmas, Roatán','Sistema primario, transformadores y sistema secundario subterráneo.'],
+  ['Desarrollo Turístico Indura, Tela','Sistema eléctrico de oficinas, sistema de bombeo e iluminación del acceso principal.'],
+  ['Municipalidad de Roatán','Estudios y consultoría para la ampliación y el desarrollo de proyectos eléctricos.']
+];
+document.getElementById('clients').innerHTML = clients.map(([t,d])=>`<div><b>${t}</b><span>${d}</span></div>`).join('');
+document.getElementById('others').innerHTML = ['Panzela','Corinsa','Hospital del Valle','Duracreto','West Bay Golf Club Black Iguana','Mohnsa','Hotel La Cordillera'].map(n=>`<span>${n}</span>`).join('');
+
+document.getElementById('yr').textContent = new Date().getFullYear();
+
+const nav = document.getElementById('nav'), menu = document.getElementById('menu');
+menu.addEventListener('click', () => { const o = nav.classList.toggle('open'); menu.setAttribute('aria-expanded', o); });
+document.querySelectorAll('#links a').forEach(a => a.addEventListener('click', () => { nav.classList.remove('open'); menu.setAttribute('aria-expanded', false); }));
+
+const sel = document.getElementById('f-svc');
+document.querySelectorAll('[data-svc]').forEach(a => a.addEventListener('click', () => { sel.value = a.dataset.svc; }));
+
+const form = document.getElementById('form'), ok = document.getElementById('ok');
+form.addEventListener('submit', e => {
+  e.preventDefault();
+  const v = id => document.getElementById(id).value.trim();
+  ok.style.display = 'block';
+  if (!v('f-name') || !v('f-msg')) { ok.textContent = 'Por favor escriba su nombre y lo que necesita.'; return; }
+  const svc = sel.selectedIndex > 0 ? sel.value : '';
+  const txt = `Hola Electroconsul, soy ${v('f-name')}${v('f-co') ? ' (' + v('f-co') + ')' : ''}.` + (svc ? `\nServicio: ${svc}` : '') + `\n${v('f-msg')}` + (v('f-tel') ? `\nMi teléfono: ${v('f-tel')}` : '');
+  const url = 'https://wa.me/50496096219?text=' + encodeURIComponent(txt);
+  const w = window.open(url, '_blank', 'noopener');
+  ok.innerHTML = w ? 'Abrimos WhatsApp con su solicitud. Si no se abrió, <a href="' + url + '" target="_blank" rel="noopener">toque aquí</a>.' : 'Toque aquí para enviar su solicitud: <a href="' + url + '" target="_blank" rel="noopener">abrir WhatsApp</a>.';
+});
+}
+</script>
+</body>
+</html>
