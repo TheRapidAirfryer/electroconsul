@@ -24,7 +24,7 @@ npx serve .
 - `index.html`: inicio
 - `nosotros.html`: historia, misión, visión y valores
 - `servicios.html`: servicios por categoría y proceso de trabajo
-- `proyectos.html`: galería de proyectos y clientes
+- `proyectos.html`: galería de proyectos
 - `equipos.html`: renta de grúa y venta de materiales
 - `contacto.html`: datos de contacto y formulario (envía por WhatsApp)
 - `privacidad.html`: aviso de privacidad
